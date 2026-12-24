@@ -1,0 +1,6 @@
+{
+  "name": "Apex Fire",
+  "description": "Fast-paced top-down tactical battle royale shooter set in the sunlit coastal compound of X Bay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
